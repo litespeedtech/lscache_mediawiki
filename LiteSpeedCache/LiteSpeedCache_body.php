@@ -1,4 +1,3 @@
-
 <?php
 use MediaWiki\User\User;
 use MediaWiki\Log\ManualLogEntry;
